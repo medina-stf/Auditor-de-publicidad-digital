@@ -2,8 +2,8 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-# --- CONFIGURACIÓN DE LA PÁGINA ---
-st.set_page_config(page_title="Dashboard Meta Ads", page_icon="📊", layout="wide")
+# Configuración de la página
+st.set_page_config(page_title="Dashboard de Publicidad Digital", page_icon="📊", layout="wide")
 
 st.title("Auditor de Rentabilidad: Publicidad Digital")
 st.markdown("Monitoreo de inversión publicitaria y retorno de flujo de caja.")
